@@ -1,7 +1,7 @@
 // status can be "online", "idle", "dnd", or "invisible" or "offline"
 export default [
     {
-        channelId: "1564545130168582164",
+        channelId: "1564545031300325417",
         serverId: "1564542297545244732",
         token: process.env.TOKEN1,
         selfDeaf: false,
